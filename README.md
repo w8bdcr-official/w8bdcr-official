@@ -59,3 +59,15 @@
 [![YOUTUBE](https://img.shields.io/badge/YOUTUBE-00FF41?style=for-the-badge&logo=youtube&logoColor=black)](https://youtube.com/@w8bdcrteam)
 
 🤖 Bots: [@w8bdcraibot](https://t.me/w8bdcraibot) · [@w8appstorebot](https://t.me/w8appstorebot)
+
+## 📊 Stars
+
+[![Star History](https://api.star-history.com/svg?repos=w8bdcr-official/w8bdcr-official&type=Date)](https://www.star-history.com/?repos=w8bdcr-official%2Fw8bdcr-official&type=date)
+
+Star history chart for this repo — it fills in as people star it.
+
+## 🌍 StarMapper
+
+[![StarMapper](https://starmapper.bruniaux.com/api/map-image/w8bdcr-official/w8bdcr-official)](https://starmapper.bruniaux.com/w8bdcr-official/w8bdcr-official)
+
+*W8BDCR's own StarMapper map — dots appear on the world map as people from around the world star this repo. The map is empty until the repo has stars.*
